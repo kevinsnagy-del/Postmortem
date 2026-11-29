@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.9.22-beta
+- Update Mod Drive 9000 to 1.6.0 together with this version. **Everyone in a party needs this version.**
+- **Your own run is set aside while you play in a party.** Opening or joining a room puts a run you have going aside -- its depth, levels, powerups and gear -- and the party starts a fresh run. When you leave the party your run comes back (CONTINUE on a waiting-room elevator) and its gear is given back at the durability it had.
+- **A party run lasts one sitting.** It is kept while the party goes back and forth to the waiting room, but not after the room is gone. If everyone disconnects, the party run waits 30 minutes for the same host's room (also after restarting the game); the elevator shows how long, and Abandon ends it early.
+- **The party is brought along by elevator.** When the host starts a roguelike or horde run, or continues the party's run, from the waiting room, everyone in the waiting room rides along to the same spot.
+- **Secret bosses (very beta):** turn them on in Mod Drive 9000 (Mods page, "Activate secret bosses"). They have party versions too: everyone sees the same boss and takes part, and each player gets their own reward.
+- **Continuing a run is free.** A continue with a life left was charged money by the game's server, and without enough money the game ended (the crash in co-op).
+- **Deep runs:** enemy stats past level 45 are now installed with POSTMORTEM. Without them, enemies deep in a run could have had broken stats.
+- **Co-op:** the boss rush escalator waits for the party's ready check before it rides. The escalators open when the host's escalators open, not on each player's own roll.
+- **Co-op:** a gear drop's pickup prompt is where the drop lies.
+- After a floor change, boxes, events and the fall rescue find the floor again at once.
+- At the end of a run your fighter's levels go back correctly in the waiting room too.
+- Riding an escalator after the host waits the same 1.5 s for it at any frame rate (at a high frame rate it gave up too soon).
+
 ## 0.9.21-beta
 - Update Mod Drive 9000 to 1.5.1 together with this version. **Everyone in a party needs this version.**
 - **Co-op chests:** an opened chest stays open for everyone and is no longer removed from a teammate's floor. Anyone can take an item chest's contents; coins and reward offers stay the opener's.

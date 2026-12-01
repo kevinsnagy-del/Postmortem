@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.9.24-beta
+- Supports the LET IT DIE update of 1 December 2026 (game 5.0.7). Update Mod Drive 9000 to 1.7.0 together with this version. **Everyone in a party needs this version.**
+- **Every boss room survives quitting the game.** Quitting during Momoko's, Meijin's, Rin's or Kiwako's fight used to bring you back on that floor with no boss (Rin's room could leave you stuck in the void); now the fight starts again. Winning still ends it for good.
+- **Kommodore Suzuki in a party:** the Mini Magnum's ride, the fight and the win are shared with the whole party.
+- **Uncle Death fights properly:** he skates in on his board, and his second phase goes dark.
+- **The corrupted floor is more corrupted** (things swap places, the floor lags) and never picks a Hazama or Heaven floor. Its Debug row shows when the secret bosses are on.
+- The Gyakufunsha keeper throws with the fighters' own throwing animation.
+- A boss's win no longer waits up to 20 seconds after the last hit.
+- The Mystery Mini Magnum has a picture (the Magnum's, shrunk to its size).
+- The Shopping Area and Tree floor reward rooms are left out for now (they never loaded and could leave you on a loading screen); the treasure room is unchanged.
+- The stuck-fighter rescue no longer fires in the waiting room.
+
 ## 0.9.23-beta
 - Update Mod Drive 9000 to 1.6.1 together with this version.
 - **Secret bosses (very beta) are switched on in the game:** the in-game Mod Drive 9000 menu, POSTMORTEM's page, "Activate secret bosses (very beta)". Kiwako, Naomi, Meijin, Rin, Momoko, Kommodore Suzuki and Uncle Death can then turn up in your runs. They are unfinished: expect rough edges.

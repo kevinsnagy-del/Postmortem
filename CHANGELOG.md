@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.9.25-beta
+- Update Mod Drive 9000 to 1.7.1 together with this version.
+- **The express elevator takes START again right after a run ends.** Its menu waited for a background fade that could get stuck, and then ignored START for the rest of the session.
+- **Boss rush:** a downed boss now counts (no kill was ever counted before), leaving a floor by the trip home is no longer paid as a kill, and the rush no longer gets stuck on a loading screen between floors (it only uses arenas that can be left).
+- **Horde waves always spawn.** When the game found no spawn spot next to you, a wave never came.
+- **No more crash leaving Uncle Death's waiting room by the Tryptamine trip home.**
+- **The VIP restroom works.** The VIP fighter was dropped by the game's server on every load.
+- No "win" is paid any more when the trip home clears a floor (lockdowns, boss fights, the team deathmatch).
+- The secret bosses speak in the game's own subtitle line instead of a big box, and have a real boss health bar instead of a name plate.
+- Meijin's fight goes to a long hallway instead of a corner. Naomi's and Momoko's floors no longer hitch when they appear. Kiwako's quiz waits until you have control. Rin's room no longer leaves the next escalator arrival stuck.
+- A boss trip that starts on a Hazama dead end now works.
+
 ## 0.9.24-beta
 - Supports the LET IT DIE update of 1 December 2026 (game 5.0.7). Update Mod Drive 9000 to 1.7.0 together with this version. **Everyone in a party needs this version.**
 - **Every boss room survives quitting the game.** Quitting during Momoko's, Meijin's, Rin's or Kiwako's fight used to bring you back on that floor with no boss (Rin's room could leave you stuck in the void); now the fight starts again. Winning still ends it for good.

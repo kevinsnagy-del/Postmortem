@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.9.26-beta
+- Works with Mod Drive 9000 1.7.1 or newer (1.7.2 recommended). A party with 0.9.25-beta can still play together.
+- **Run money is carried until you get home.** Kill coins and SPIRIT that POSTMORTEM pays during a run count right away, but a final death now loses them, and getting back to the waiting room alive pays them into the bank -- the drone counts them in.
+- **The drone shows the right numbers.** After a run the SPIRIT number could show the save's raw bank instead of yours.
+- **No more floating vaults.** Things POSTMORTEM places on a floor (bank vaults, bomb stations, shrines, Kiwako's tripods, the mystery buttons, a skateboard left lying, leftover horde enemies and more) are removed when you leave that floor instead of staying in later floors and the waiting room.
+- **Rides down into Heaven and Hazama floors no longer stall.**
+- A skateboard found on a floor sits on the ground more often (it hovered on about a third of floors).
+- A Lockdown or Death's Door rolled on a floor with nothing to seal comes on the next floor instead of being lost (as events whose enemies cannot spawn on a floor already did).
+- Falling through the air after a warp is caught, and nothing is "caught" while a level is still loading.
+- A fighter whose levels a run left above its grade's top is put back on its own levels.
+- Hazama floor names no longer show a floor number.
+- Reward choosers wait until you have control after arriving, and always give control back.
+- In co-op a teammate keeps the party's grade 7 / 8 across the host's floors.
+- Balance: two overall settings at the top of balance.tsv, enemyHpX and enemyDamageX (1 = as tuned; 1.2 = 20 % more), for every kind of enemy.
+
 ## 0.9.25-beta
 - Update Mod Drive 9000 to 1.7.1 together with this version.
 - **The express elevator takes START again right after a run ends.** Its menu waited for a background fade that could get stuck, and then ignored START for the rest of the session.

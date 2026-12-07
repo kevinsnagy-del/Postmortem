@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.27-beta
+- Works with Mod Drive 9000 1.7.1 or newer (1.7.3 recommended). A party with 0.9.26-beta can still play together.
+- **A final death no longer hangs or breaks the save.** Reward choices no longer open over the death screen (it could sit there for minutes); the first ride after a final death and a relaunch no longer crashes the game's server; and dead fighters are paid and replaced again, so a save can no longer end up with no fighter at all.
+- **Deaths in the arenas count.** Dying in Momoko's, Meijin's or Suzuki's arena, in a horde lockdown or on the skateboard now ends the fight as it should, and the Jackal rescue in the lives system works (the game keeps a dead fighter at 1 HP, which these never noticed).
+- **No more headless fighter.** An enemy could start a head-cut finisher on you that POSTMORTEM's hit limit kept from killing you, leaving you alive with no head. An enemy now only starts that finisher when it kills.
+- **No more crash from the Reaping / Ragnarok rage slashes** (one of their effects ends the game when drawn at a distance; it is skipped now).
+- **Resumed runs stay on the leaderboard.** A run continued later with all its side files was dropped from the ranking.
+- A rare reward-part registration could end the game when the bag was not where it was expected; it is skipped instead.
+- **Co-op:** Naomi stays when a party is on her floor (the host removed her right after she came); a party member's BANK event works (it always failed after 30 s); the elevator sub-stops open for everyone in a session; a broken spawn message from the host is ignored instead of spawning an enemy at the map's origin.
+- Less log spam on floors without treasure spots.
+
 ## 0.9.26-beta
 - Works with Mod Drive 9000 1.7.1 or newer (1.7.2 recommended). A party with 0.9.25-beta can still play together.
 - **Run money is carried until you get home.** Kill coins and SPIRIT that POSTMORTEM pays during a run count right away, but a final death now loses them, and getting back to the waiting room alive pays them into the bank -- the drone counts them in.

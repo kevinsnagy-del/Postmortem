@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.9.28-beta
+- Works with Mod Drive 9000 1.7.1 or newer (1.7.4 recommended). A party with 0.9.27-beta can still play together.
+- **End run is final at once.** Dying right after choosing End run could still use a free continue.
+- **Kiwako's fight works from start to end.** Her helpers now appear in her room (phase 2 could never start), they leave when she is beaten, and the elevator out of her room (and Rin's) takes you back to the floor instead of home. Leaving her room any other way no longer keeps every later escalator closed.
+- **Leaving Uncle Death's room with Tryptamine D** no longer breaks your next run's start.
+- **Horde mode:** going home with Tryptamine D in the middle of a wave no longer pays that wave's SPIRIT, heal and repair.
+- **Mushroom shop:** the tracked-decal view can be closed again (it kept reopening on the BUY tab).
+- **Coin locker:** a draw the game's server did not answer can no longer be offered again (a second draw ended the game); mushrooms moved to the locker at the start of a run leave your bag even when the floor loads before the answer arrives.
+- Arena fighters and helpers that died were sometimes still treated as alive (the game keeps a dead fighter at 1 HP).
+
 ## 0.9.27-beta
 - Works with Mod Drive 9000 1.7.1 or newer (1.7.3 recommended). A party with 0.9.26-beta can still play together.
 - **A final death no longer hangs or breaks the save.** Reward choices no longer open over the death screen (it could sit there for minutes); the first ride after a final death and a relaunch no longer crashes the game's server; and dead fighters are paid and replaced again, so a save can no longer end up with no fighter at all.

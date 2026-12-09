@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.30-beta
+- Works with Mod Drive 9000 1.7.1 or newer (1.7.5 recommended). A party with 0.9.29-beta can still play together.
+- **Kiwako (secret boss):** a quiz answer left over from your last fight with her no longer costs you 30 seconds and makes her faster at the start of the next one.
+- **VIP restroom:** a VIP you carry to an escalator now goes into one of your restroom toilets, as in the main game -- it earns SPIRIT in real time, collected at the toilet. When every toilet is full, the VIP who has been there longest leaves (its earnings are paid first). New Tower of Death Metal upgrade **VIP RESTROOM**: one more toilet per level.
+- **Fixed a crash** when a VIP went into a free toilet.
+- **Death 'Roids and materials are really paid now.** Tower of Death Metal upgrades, decal research and premium gear took their 'Roid / material cost from nobody -- the items stayed in your bag. Suzuki can now really take a material from you.
+- **The floor elevator lock works:** a run floor's elevator now stays locked until half its enemies are down (it was never locked).
+- **Leaderboard:** your record character (the fighter of your deepest floor / highest wave) now shows in 3D on your own row's Switch Display view -- it never appeared.
+- **Lockdowns:** dying for good during a lockdown no longer counts as clearing it (it gave a reward, an achievement point and Second Wind).
+- **Death Bag:** the quality ring on a single mushroom now shows on its picture in the bag (it was not drawn there, and the quality number was hidden too).
+
 ## 0.9.29-beta
 - Works with Mod Drive 9000 1.7.1 or newer (1.7.5 recommended). A party with 0.9.28-beta can still play together.
 - **VIP event:** a finisher no longer kills the VIP for good (it skipped the VIP's revive and the event was lost) -- knock the VIP down and carry it to an escalator.

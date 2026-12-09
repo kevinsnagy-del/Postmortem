@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.29-beta
+- Works with Mod Drive 9000 1.7.1 or newer (1.7.5 recommended). A party with 0.9.28-beta can still play together.
+- **VIP event:** a finisher no longer kills the VIP for good (it skipped the VIP's revive and the event was lost) -- knock the VIP down and carry it to an escalator.
+- **VIP in the restroom:** the server's record of the VIP is restored before every request, so a VIP kept in your restroom stays safe after the game is restarted.
+
 ## 0.9.28-beta
 - Works with Mod Drive 9000 1.7.1 or newer (1.7.4 recommended). A party with 0.9.27-beta can still play together.
 - **End run is final at once.** Dying right after choosing End run could still use a free continue.

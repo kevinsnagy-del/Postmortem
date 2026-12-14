@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.31-beta
+- Supports the LET IT DIE update of 14 December 2026 (game 5.0.8). Update Mod Drive 9000 to 1.8.0 together with this version. **Everyone in a party needs this version.**
+- **Co-op: party members take the elevator when the host does.** When the host started a run by elevator, everyone else was sent up the escalator and could land on another floor -- the party now arrives by elevator together, as before.
+- **The golden express elevator in the hub opens on every POSTMORTEM save.** On some saves its doors stayed shut and the hostess never asked.
+- **The merchants' voice lines are made on install.** The installer could not make them (a file was missing from the download).
+- Fewer false alarms in the run log (a parked run, a run's gear still being taken off, the gear grade lock switched off).
+
 ## 0.9.30-beta
 - Works with Mod Drive 9000 1.7.1 or newer (1.7.5 recommended). A party with 0.9.29-beta can still play together.
 - **Kiwako (secret boss):** a quiz answer left over from your last fight with her no longer costs you 30 seconds and makes her faster at the start of the next one.

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.9.32-beta
+- Update Mod Drive 9000 to 1.8.1 together with this version. **Everyone in a party needs this version.**
+- **A fighter's levels end with the run.** If the game closed before the reset was saved, the fighter kept the run's levels (a level 7 with no run in progress). Every fighter is level 1 outside a run, and a fighter stuck higher goes back to 1 in the waiting room.
+- **Prompts answer PlayStation controllers and the keyboard:** the boss rush escalator, shrines, the mystery buttons, Naomi, Meijin's machine, the skateboard, bombs and the VIP.
+- **A works in menus again while one of our prompts is on screen,** and a press in a menu no longer counts for the prompt behind it.
+- **The Corrupted Metro's prompt stands at its station.** It could appear at the boss rush escalator.
+- **Secret bosses fight with their own hands.** Naomi, Meijin, Momoko, Rin and Suzuki no longer carry a random weapon, and hit as hard as before. Uncle Death's scythe, Kiwako's motorcycle and the Gyakufunsha keeper's goods stay.
+- Naomi's hand no longer grips an invisible weapon while she texts on her phone.
+- GLASS CANNON, BERSERK, WRATH and FRAIL keep their attack change after a trip home with Tryptamine.
+
 ## 0.9.31-beta
 - Supports the LET IT DIE update of 14 December 2026 (game 5.0.8). Update Mod Drive 9000 to 1.8.0 together with this version. **Everyone in a party needs this version.**
 - **Co-op: party members take the elevator when the host does.** When the host started a run by elevator, everyone else was sent up the escalator and could land on another floor -- the party now arrives by elevator together, as before.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.33-beta
+- **Everyone in a party needs this version.** Update Let Us Die to 0.9.26-beta together with it.
+- **The floor elevator home is always open.** It no longer waits until half the enemies are defeated. Only Kiwako's and Rin's rooms still hold their elevator.
+- **A mushroom has the same quality for everyone in the party.** Mushrooms you already have keep their quality.
+- **Escalators in a party:** your kills count toward opening them all the time, and a ready check can only start once they are open.
+
 ## 0.9.32-beta
 - Update Mod Drive 9000 to 1.8.1 together with this version. **Everyone in a party needs this version.**
 - **A fighter's levels end with the run.** If the game closed before the reset was saved, the fighter kept the run's levels (a level 7 with no run in progress). Every fighter is level 1 outside a run, and a fighter stuck higher goes back to 1 in the waiting room.

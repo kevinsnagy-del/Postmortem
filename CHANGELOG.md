@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.9.34-beta
+- **Everyone in a party needs this version.** Update Let Us Die to 0.9.27-beta and Mod Drive 9000 to 1.8.2 together with it.
+- **Every secret boss for a party of 2 to 4.** Kiwako, Uncle Death, Momoko, Rin, Suzuki, Naomi, Meijin and the Manhunt boss are the host's: every teammate sees the same fight, and only the host decides how it goes.
+- **A boss fight goes on when the host leaves the party.** The fight is taken over where it stood instead of vanishing.
+- **Meijin's match goes on when the host falls,** as long as a teammate is still standing.
+- **Uncle Death's waiting room:** the party follows the host there, and he grows stronger with every teammate (70 % more health each). You arrive at the escalator without the train ride, and he comes when someone walks out of the hallway into the room. A fall there costs a life instead of ending the run.
+- **The mystery buttons count on the host's save,** and teammates can press them too.
+- **Suzuki's turrets give no experience points.**
+- **An escalator ride cut off by a trip home no longer breaks the next ride.**
+- The Corrupted Metro from the waiting room works again.
+- While you watch a teammate, the coin count and the button hints no longer sit behind the minimap.
+- Fixed two crashes: going home from the waiting room with a death screen open, and taking an elevator on a save that had never ridden one.
+
 ## 0.9.33-beta
 - **Everyone in a party needs this version.** Update Let Us Die to 0.9.26-beta together with it.
 - **The floor elevator home is always open.** It no longer waits until half the enemies are defeated. Only Kiwako's and Rin's rooms still hold their elevator.

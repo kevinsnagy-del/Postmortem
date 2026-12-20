@@ -1,5 +1,54 @@
 # Changelog
 
+## 0.9.35-beta
+- **Everyone in a party needs this version.** Update Let Us Die to 0.9.28-beta and Mod Drive 9000 to 1.8.3 together with it.
+- **Kiwako's clock runs.** It always stood still, so her fight is harder now: 180 seconds, and a wrong answer costs time.
+- **120 parts can be researched again.** They asked for a material that does not exist.
+- **Strong haters wear their real decals.** 34 of 52 did nothing, all of the 5-star ones among them, so haters are tougher from rank 3.
+- **POSTMORTEM stays out of the normal game:** its mushrooms, decals, gear, shop goods and free item chute are only there in POSTMORTEM now.
+- **A run left with Quit game or after a crash is kept** when you play the normal game first. It was deleted on the title screen.
+- **Closing the game on the way home keeps your run,** and so does a server error.
+- **Going back to the normal game** can no longer take your fighter's EXP there, and POSTMORTEM's darkness and fog stay behind. The Four Forcemen machine has the normal prices again.
+- **A crash on the first floor** gives back what you paid for the run.
+- **The blood pacts' SPIRIT bonus** is paid after a trip home, too.
+- **"Start POSTMORTEM over"** really starts over: no old Bloodnium, goods, pacts or run.
+- **In a party:** a slow loading player lands on the same floor as the others, the run goes on with the new host, a slow ride home does not end it, and a player who quit or crashed can come back into it for 30 minutes.
+- A shared event goes on while a teammate is standing, and nobody is paid twice for it.
+- **What the bosses say is shown as a subtitle.** Most of their lines were never seen.
+- Leaving Kiwako's fight no longer locks the waiting room's elevator.
+- **Mushrooms:** Ember, Grounding and Antidote Cap protect instead of hurting you, Blink Shroom warps you on every floor, and nine texts say what really happens.
+- **The Bible pages** were brought up to date: 28 texts described things that work differently.
+- With Heavenly Designs installed, perfect guards and stealth attacks count for the achievements.
+- **The title video plays again** when the game has no seasonal title screen.
+- **A weapon dropped by the host's hater lies where you see it.** It could be invisible, with a chest on the map.
+- **The stamp machine's timing game no longer shows for a moment** before it is skipped.
+- About 100 messages are shorter, so each fits its box.
+- **Your progress files are safe in a crash.** Coins, medals, unlocks, achievements and the run could be emptied if the game died while saving one of them.
+- **Quitting a floor keeps the XP you earned on it,** also after a crash or Back to title.
+- **A suspended run keeps its stored offers, blessings and banishes** after the game is closed.
+- **Rewards no longer get lost.** An offer that could not be shown, bagged or paid waits in the pause menu (X) instead of vanishing, and closing the game keeps it.
+- A waiting reward rolls once. It used to roll again every moment, with a chance for a super weapon each time, so some offers were full of them.
+- The starter weapon choice can no longer be closed without a weapon.
+- **Kiwako comes as rarely as intended:** 5 % of final deaths. Her chance was rolled many times on every death screen.
+- **Watching a teammate after your last life** no longer runs on into the paid continue screen behind it. A Jackal's kill on the last life lets you watch as well.
+- **Super weapons:** Shinigami's rage move could end the game. Thousand Fists can use its rage move and finishers, and works with keyboard and mouse. Shadowpiercer's jump to the next enemy works on every tier. Powers no longer fire in menus.
+- **Teammates see your super weapon's effects** in the right size and colour: rings, clouds, the wall of fists, cuts and smoke.
+- **Decals:** Light Traveler worked backwards, Bare Knuckle gave almost nothing, One Way Ticket could take all your health, and Auto Guard could bring back the dead. Call for Vengeance and Maintenance Staff did nothing and have new effects: a hard hit fills a Rage stock, and each new floor pays kill coins.
+- The cards of the run decals show the real numbers.
+- **Mushrooms:** Sproutshroom and Bloomshroom give their full levels, and Knuckle Shroom really gives +50 %.
+- **Treasure Nose works:** treasure rooms come up to 90 % more often. The Hunted pact brings more Jackals.
+- **In a party the host decides these too:** Suzuki's turrets, mines and the keeper's throws, Momoko's mushrooms, the skateboard, the strength of the enemies' gear, Midas Touch's burning enemies, and the corrupted floor, which never reached the others.
+- **Coming late to a boss's room or a floor with a horde or event** gives you the same fight, the same enemies and the same reward. This also goes for enemies that came while the host was still alone.
+- **A won lockdown pays everyone in the party.** Members also get the pay for long events they were in for.
+- A hunted enemy in a lockdown glows red.
+- A boss no longer stands still when the host falls, and riding away from Naomi is no win.
+- **Achievements that could not be reached** ask for what the game really has. The King title and the highest world level keep counting at the level cap.
+- Death Metal for waves and bosses is paid once, not twice.
+- Cursed, Blood Moon and Clock rewards are kept when the next ride leads to a boss or a treasure room.
+- The floor machine gives your coins back when it cannot give you the goods, and the freezer keeps what it rerolled.
+- A new POSTMORTEM save starts without the old one's decal levels, rank card and mails.
+- On keyboards and in other languages the button guides keep their letters.
+
 ## 0.9.34-beta
 - **Everyone in a party needs this version.** Update Let Us Die to 0.9.27-beta and Mod Drive 9000 to 1.8.2 together with it.
 - **Every secret boss for a party of 2 to 4.** Kiwako, Uncle Death, Momoko, Rin, Suzuki, Naomi, Meijin and the Manhunt boss are the host's: every teammate sees the same fight, and only the host decides how it goes.

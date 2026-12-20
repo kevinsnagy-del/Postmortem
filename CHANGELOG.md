@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.9.36-beta
+- **Everyone in a party needs this version.** Update Let Us Die to 0.9.29-beta and Mod Drive 9000 to 1.8.4 together with it.
+- **POSTMORTEM's own content is back.** Since 0.9.35-beta the game missed everything that only exists in POSTMORTEM: super weapons came as an empty hand, and its extra mushrooms, decals, gear and shop goods could be missing too.
+- **The Jackal yo-yo has its red centre back.** Only the Bizarre Jojos are recoloured now; the change used to reach every Jackal yo-yo, in the normal game too.
+- **Midas Touch works for the whole party.** New floors get the extra fired-up enemies, whoever made the prayer. Before, that only happened when you played alone.
+- **The party's run is kept when the host leaves the waiting room** and someone else becomes the host.
+- **Event enemies left over at the end are gone for everyone.** Teammates could be left with an enemy nobody could kill.
+- **Events end with their clock.** Some went on when their enemies could not appear.
+- **"Live through random events" counts every event you win.** It counted almost none, so these achievements come faster now.
+- **Second Wind and the lockdown achievement** count for party members too.
+- **Decal Picks you bought stay decals** after the game was closed. They could turn into gear.
+- **Hernia only takes your Bloodnium when the purchase goes through.**
+- Joining a party in the middle of a horde shows the right wave.
+
 ## 0.9.35-beta
 - **Everyone in a party needs this version.** Update Let Us Die to 0.9.28-beta and Mod Drive 9000 to 1.8.3 together with it.
 - **Kiwako's clock runs.** It always stood still, so her fight is harder now: 180 seconds, and a wrong answer costs time.

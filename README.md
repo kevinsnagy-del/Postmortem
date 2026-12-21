@@ -63,9 +63,12 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 
 ## Install
 
-1. Install [Mod Drive 9000](https://github.com/kevinsnagy-del/ModDrive9000) first.
-2. Download `Postmortem-<version>.zip` from [Releases](../../releases), close the game, and unzip it into the LET IT DIE folder.
-3. Open `ModDriveInstaller\ModDrive9000.exe` and choose **Apply mods to the game**. It adds POSTMORTEM to the title menu and builds its art, title movie and music **from your own game files**. This takes a few minutes, and your files and saves are backed up first.
+**You do not need to download anything from this page.** POSTMORTEM is in the mod list of the [Mod Drive 9000](https://github.com/kevinsnagy-del/ModDrive9000) app:
+
+1. Install [Mod Drive 9000](https://github.com/kevinsnagy-del/ModDrive9000) and close the game.
+2. In the app, under **Mods**, find **Get more mods**, tick **POSTMORTEM** and choose **Add selected**. It is downloaded, checked and added to the game for you. This adds POSTMORTEM to the title menu and builds its art, title movie and music **from your own game files**. It takes a few minutes, and your files and saves are backed up first.
+
+*By hand instead (only if the app cannot download it):* take `Postmortem-<version>.zip` from [Releases](../../releases), unzip it into the LET IT DIE folder, then choose **Apply mods to the game** in the app.
 
 **Updates and removal:** in `ModDriveInstaller\ModDrive9000.exe`, under **Mods** (betas update to newer betas). Your POSTMORTEM save `pmortem.sav` is kept.
 

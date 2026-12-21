@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.9.37-beta
+- **Everyone in a party needs this version.** Update Let Us Die to 0.9.30-beta and Mod Drive 9000 to 1.8.5 together with it.
+- **You no longer lose a weapon on the way home.** With six weapons, one could vanish when you went back to the waiting room, and others could change slot. Every weapon keeps its own slot now.
+- **A weapon reward fits when everything is full** (bag, all six weapon slots, armour): the weapon it replaces makes room first.
+- **Ranked runs.** The online leaderboard now checks a solo run while you play it. You have 5 ranked runs a day; a run counts once it reaches depth 3. The elevator's START row says how many are left, and a paused run says whether it is ranked. Switch "Ranked runs" off on POSTMORTEM's page to play without it.
+- **If the leaderboard cannot be reached** during a ranked run, you are asked: go home and let the run wait, or go on unranked. You can play an unranked run meanwhile.
+- **A death counts, also when the game is closed on the death screen.** The run waits in the waiting room, and continuing it costs one run life.
+- **Out of lives in a party:** you stay with your team as a ghost and watch, and can play again when the host starts a new run.
+- **Boss rush in a party:** teammates are no longer told to use the elevator while they are already being taken along, and somebody still in the result screen is told to close it.
+- **A new party leader keeps the party's settings,** also how tough the enemies are for its size.
+- **Your next run starts clean.** Decals and offers of the last run could go on when you started a new one quickly.
+- **A paused run's fighter stays in the freezer** until that run is over. Your own run set aside for a party takes its blood pacts, Reroll Pack and points along.
+- Dismantling Death 'Roids pays POSTMORTEM's rate.
+- On screens wider or narrower than 16:9, POSTMORTEM's own displays stand where they should.
+- An elevator confirmed right after the game has loaded no longer ends the game.
+- The secret bosses are switched off for now. They will come back when they are ready; a fight you have saved can still be finished.
+
 ## 0.9.36-beta
 - **Everyone in a party needs this version.** Update Let Us Die to 0.9.29-beta and Mod Drive 9000 to 1.8.4 together with it.
 - **POSTMORTEM's own content is back.** Since 0.9.35-beta the game missed everything that only exists in POSTMORTEM: super weapons came as an empty hand, and its extra mushrooms, decals, gear and shop goods could be missing too.

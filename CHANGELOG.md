@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.9.38-beta
+- It can play together with 0.9.37-beta.
+- **Quit game saves the floor first.** Gear you had taken in the last minute was lost, and its box stayed empty. The next time you start, the run waits in the waiting room with CONTINUE on the elevator. A boss rush still puts you back at the start of its floor.
+- **Your starter weapon is never lost.** Closing the game in the first moments of a run could leave you without it, and without a bought Extra Life. This works in horde and boss rush too.
+- **Your progress is safe when the PC goes off while the game saves.** In rare cases the save was gone and POSTMORTEM started over.
+- **Expanding the coin locker no longer ends the game** when your kill coins came from POSTMORTEM's rewards.
+- A run set aside for a party keeps all of its gear when the game closes while you get it back.
+- A life from Jizo's Mercy is kept when you quit right after it.
+- On floor 1, decals, power-ups and prayers you paid for come back after a crash.
+- A Today's Lineup piece above your grade is still equipped after a restart, once you reach its grade.
+- **Trash is always in the Death Bag's menu.** After you had looked at gear on the floor, items and mushrooms could not be thrown out of the bag any more.
+- End run works while a reward is on the screen.
+- A weapon is never thrown out while the game loads your fighter.
+- On slow PCs, a run no longer ends when an error brings you back to the title.
+
 ## 0.9.37-beta
 - **Everyone in a party needs this version.** Update Let Us Die to 0.9.30-beta and Mod Drive 9000 to 1.8.5 together with it.
 - **You no longer lose a weapon on the way home.** With six weapons, one could vanish when you went back to the waiting room, and others could change slot. Every weapon keeps its own slot now.

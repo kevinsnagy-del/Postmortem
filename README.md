@@ -16,7 +16,7 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 - **Random fighters** from your freezer. Death is permanent: a fallen fighter stays behind as a hater.
 - **Lives** instead of kill-coin continues. Quitting the game does not refill them.
 - **Continue later:** ride a floor elevator back to the waiting room, or use Tryptamine D or a Solo Shelter, and the run is saved, even if you close the game. The hub elevators offer **CONTINUE** with the run's stats (run points, waves, lives, world level), and the **Abandon run** row there (or **X**) ends the run. Continuing sends the bag's mushrooms, beasts and healing items to the storage locker (healing items that do not fit go to the reward box).
-- **Quit mid-floor** and the next launch puts you back on that floor, in the same run.
+- **Quit mid-floor** and the run waits for you: **CONTINUE** on the waiting room's elevator goes on with it. (A boss rush starts again on the floor you left.)
 - **Level up on the floor** (X in the pause menu); levels reset when the run ends. Your **world level** and **grade** grow as you play, and grade-ups to **grade 7** happen by themselves.
 - **12 blood pacts** chosen on the elevator, for more or less SPIRIT: No Hub Upgrades, Mythic, No Decals, Brittle, Masterwork, Hunted, Overtime, Locked Down, Fog of War, Safe Passage, Quiet World and Randomizer (random weapons and armour every floor instead of powerups).
 - **Fall catch:** falling out of the map puts you back where you stood, at a cost of 10 % HP.
@@ -32,9 +32,9 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 - **Super weapons:** Death Toll, Hellhound Pair, Shadowpiercer, Thousand Fists, Bizarre Jojos, Yggdrasil and Shinigami, each with its own look and its own mechanic.
 
 ### Enemies and events
-- **No damage sponges:** deeper means enemies that hit harder and come in greater numbers, not enemies with more health. The first floors are gentler, and no single hit can take more than a share of your health.
+- **No damage sponges:** deeper means enemies that hit harder and come in greater numbers, with only a little more health. The first floors are gentler.
 - **Elite enemies** with auras that grow with depth: **fast**, **explosive** and **regenerating**. Deeper floors bring **reinforcements**.
-- **Random events**, more often the deeper you go: Ambush, Manhunt, Jackal Raid, Poison, Bomb, Bank, Legendary Beast, Lockdown, Blood Moon, Supply Drop, Cursed Floor, Thunderstorm, Heaven Detour, and a VIP to carry out.
+- **Random events**, more often the deeper you go: Ambush, Jackal Raid, Poison, Bomb, Bank, Legendary Beast, Lockdown, Blood Moon, Supply Drop, Cursed Floor, Thunderstorm, Heaven Detour, and a VIP to carry out.
 - **Depth gloom:** the floors get darker the deeper you go (with or without Heavenly Designs).
 
 ### Blessing shrines
@@ -51,14 +51,14 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 - The vanilla gear services, mails and tutorial cards that do not apply are closed, filtered or rewritten.
 
 ### Records and leaderboards
-- **Achievements** in Naomi's terminal (the rolodex), with dailies, weeklies and monthlies that pay season points.
+- **Achievements** in Naomi's terminal (the rolodex), with dailies, weeklies and monthlies that pay legacy points.
 - **A profile card** with a title and a picture you unlock.
 - **The floor map** shows the floors you have visited, by name.
-- **Online leaderboards:** Overall, Roguelike, Horde, Boss Rush, Achievements and Run Points, all-time and per two-month season, with the past seasons kept. Record runs are checked by the leaderboard server, and a save that used debug tools does not post.
+- **Online leaderboards:** Overall, Roguelike, Horde, Boss Rush, Achievements and Run Points, all-time and per three-month season, with the past seasons kept. Record runs are checked by the leaderboard server, and a save that used debug tools does not post. POSTMORTEM asks you once if you want to take part: your Steam name and your results are then shown to other players.
 
 ### Also
 - **Restored cut content:** four cut decals and 32 mushrooms for the mushroom effects the game handles but never used. Plus the console collab decals and gear.
-- **Co-op:** POSTMORTEM runs can be played together with [Let Us Die](https://github.com/kevinsnagy-del/LetUsDie); the party leader saves and continues the run, the others follow.
+- **Co-op:** POSTMORTEM runs can be played together with [Let Us Die](https://github.com/kevinsnagy-del/LetUsDie); the party leader has the save and continues the run, the others keep their place in it. If the leader is gone and the party plays on, the save goes to the new leader. You can keep one saved run for each team size (two, three or four players) beside your solo run. A run belongs to the players who started it: nobody new joins until it is over, and its enemies stay as strong as for the team you started with.
 - Its own title movie and title music.
 
 ## Install

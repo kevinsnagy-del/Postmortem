@@ -1,5 +1,88 @@
 # Changelog
 
+## 0.9.39-beta
+- **Everyone in a party needs this version.** Update Let Us Die and Mod Drive 9000 together with it.
+- **A party's run keeps the strength it started with.** Start with four players and the enemies stay made for four until the run ends, also when somebody leaves. Nobody new can join a run that has started.
+- **A party's run waits for you without a time limit.** It used to end 30 minutes after the party was gone. Out of a room the elevator starts or continues your solo run, in a room the party's run is there again. Neither ends the other.
+- **One saved run for each team size:** one for two players, one for three and one for four, beside your solo run. A new run ends only your saved one of as many players, and START asks you first.
+- **A party's run has one save: its leader's.** The leader opens the room and goes on with it. The others keep their place in the run, with their own lives, gear and levels, also when they play with other people in between.
+- **When the leader is gone on a floor and the party plays on, the save goes to the new leader.** The old leader can come back as one of the team.
+- **A floor stays as you left it when you continue.** Vending machines you broke stay broken (they could pay twice), a defeated mid-boss stays defeated, and mushrooms, items and beasts you took are gone.
+- **Auto Guard works on a Cursed Floor and under BERSERK.** Both took the health it gave back for a heal and removed it again. The same goes for your health between the rounds of a Meijin duel.
+- **Going on with a run no longer sets off your decals and blessings.** The health you left with was put back, and Auto Guard healed you to full, GLASS CANNON took half as much again and Conqueror's Seal was used up. The same goes for health you pay at a shrine.
+- Falling with a reward choice open no longer lets you walk under the cards.
+- **Nothing else reacts to your buttons while you choose a decal.** Super weapons took REROLL and BANISH, a shrine or the party's escalator took A, and in a party you were moved away after 30 seconds of reading.
+- "Untouchable" is no longer lost to a refused heal on a Cursed Floor or to health paid at a shrine.
+- **Your party can leave while you choose a reward.** The choice waits for you and you go along at once. Before, the decal cards stayed up over the ride and the next floor, and you could get control in the middle of the arrival.
+- **"Later" for decals too:** B puts the choice aside with the same three decals, and X in the pause menu opens it again. A choice that is interrupted, by an enemy or by your party leaving, waits there in the same way.
+- **A question on the screen is no longer answered by the party's ready check.** Yes to the ready check could buy what a shop had just asked about, or abandon your run.
+- Taking SPIRIT or COINS instead of a decal no longer uses up the choice when it can't be paid.
+- **A decal choice on the screen is kept** when the game closes: it waits in the pause menu.
+- **A daily box you earned waits until you open it.** It was gone when you came back after midnight (UTC).
+- Turning the PC's clock back no longer costs you the day's achievements.
+- **Rerolls no longer fill up** each time you leave a floor and continue on it.
+- A player who joins a party's run later has the right depth from the first floor.
+- **The season reward counts your real rank.** The place on the season's final leaderboard decides it, and it is paid in the waiting room. Switch the leaderboard off later and a season you were ranked in still pays. A season you were not ranked in pays nothing.
+- **Decals that did nothing work now:** the ones that save you from death, show the map or season meat, both Super Helmets, Phoenix, Brainmycin and Guardmycin. Slowmycin and Skillmycin no longer remove good effects.
+- **Saying No on the life screen works as promised:** half of your bag goes to the reward box. In a party you now watch your teammates instead of going straight home.
+- **The LOST BAG upgrade works on the first death after starting the game too.** Until now that death sent nothing to the reward box. The same goes for the half of your bag that is saved when you say No with a life left.
+- A player who is out of the run stays out until a new one, also when the lead passed to somebody else or the last player was alone in the room for a while.
+- **Using a life after the leader died for good no longer ends your run.** You stay on the floor and lead the party on, with the same pacts and difficulty.
+- **Bringing the party's run home after the leader died for good no longer deletes it.** You keep the lead in the waiting room and can continue the run; the fallen leader leads again when it is over.
+- Left alone in a party's run, you keep the party's pacts until the run ends.
+- A run you left waiting keeps its own difficulty, also after you joined a party that played another one.
+- **A run set aside for a party comes back to the floor you left.** It came back to other rooms, with chests and enemies missing.
+- A floor in a power outage or a fog night still is one when you continue the run.
+- **Floor cleared:** the explored share you see is the one the reward asks for, and it is kept when you continue.
+- Two fallen fighters with the same name leave two ghosts, each with its own gear.
+- Buying at Hernia's machine no longer fills your bag on paper, and its list opens with a full bag too.
+- The ordinary Glinty Magnum is no longer tiny after you held the Mystery Mini Magnum.
+- Someone who is out of the run and follows the party no longer shows Valhalla's wings in the air.
+- Who is out of the run and watches no longer earns SPIRIT, choices or Death Metal from what the party does.
+- **Horde waves go on when another player takes the lead:** the wave you are fighting still pays everyone. In a roguelike run most events go on too; one that can't says that it broke off.
+- **Coin and SPIRIT decals pay what they show.** The BANK event does too.
+- **Weapon upgrades are offered for every weapon again.** They stopped for a weapon once your save knew it.
+- A super weapon inside a lucky drop is no longer thrown away, and a run you set aside keeps its super weapon.
+- Gear of the Jackals, Jojos and Forcemen has a player's values when you wear it, and a premium bonus counts from the first moment.
+- **SPIRIT and kill coins above 9,999,999 earned in all arrive again.**
+- BLOOD MOON makes every enemy stronger, SWARM enemies have less health as promised, and all players of a party see the same event fighters.
+- Dying at a paid Forceman no longer pays the win.
+- **POSTMORTEM asks you once about the online leaderboard**, in the waiting room. It shows your Steam name and your results to other players. Say No and nothing is sent. You can change it in the options.
+- Starting over no longer costs you the reward of the season you played in.
+- **Your save has a seal.** A POSTMORTEM save changed outside the game does not rank until you put its newest whole backup back (Mod Drive 9000 > Backups) or start over. Playing on works either way.
+- **Your best results stay on the leaderboard** until you beat them, also after you deleted your save.
+- A final death counts also when the game is closed during it.
+- Free lives cannot be refilled through the normal game any more.
+- A powerup keeps its price when you go on with a run after closing the game. Changing decals no longer drops the ones above your open slots.
+- Material you paid with stays paid, also when the game crashes right after it.
+- A shop or the gacha no longer takes the button you press for the ready check.
+- The upgrade map keeps its full width every time you come home.
+- **A run you put down keeps its floor event.** A curse, a carried event, a floor boss or a Forceman you paid for is still there when you continue.
+- A Forceman you paid for and can no longer reach gives you your coins back, and one you have beaten cannot be paid and beaten again by going home.
+- Dying in BLOOD MOON no longer takes its XP bonus away while its strong enemies stay.
+- A boss wave without room for its boss pays as an ordinary wave.
+- A blueprint taken with a full bag is no longer made a second time after a restart, and it never ends up in a new save after START OVER.
+- Kills with your mines and fires count for weapon achievements in a party.
+- Charon's souls stay with your run when you close the game.
+- Yggdrasil and the Fire Rod burn in their own colour again after Skybreaker or Valhalla.
+- When your save is held by another program, the title says so.
+- The Hellhound Pair no longer fires for free while you are knocked down, and Valhalla's step works at the end of a roll.
+- A shrine's curse or fortune no longer follows you into a new save.
+- START OVER also clears the recipes you track in DeatHUD.
+- **Leaving a run from a treasure room no longer mixes up the floor before it.** When you continued, boxes you had opened could be back and pay again, or boxes you had not opened were gone.
+- A crash in a guarded treasure room no longer makes the guardian disappear.
+- A stored upgrade card never lowers a piece you have upgraded further since.
+- **A shrine you prayed at stays used** when you leave the run and go on with it. It could be prayed at again after every return, and a shrine you had not used could be gone.
+- The guardian of a treasure room pays by the run's depth again after a crash or with the QUIET WORLD pact, and it is still there after a crash in a horde run too.
+- A grade up that could not be written at once is tried again instead of being given up for the session.
+- In a party's horde you no longer miss an event because your copy of the last one was still running.
+- Decal R&D plays the refusal sound when something is missing, and tells you when that is a Rainbow Skillshroom.
+- Selling a mushroom from the coin locker works again after a sale was cut off by the party leaving.
+- **Fixed a crash after leaving POSTMORTEM for the normal game.** Opening the pause menu in POSTMORTEM and then going back to the title to play the normal game could damage the game's memory: it crashed at some point later.
+- A teammate left behind on another floor can no longer take the leader off theirs by using an escalator. They get brought to the party instead.
+- **"Start POSTMORTEM over" works while you play POSTMORTEM.** Press it, go Back to title and choose POSTMORTEM. It used to work only from the normal game.
+- Your options and your run are read again when another program held their files while the game started.
+
 ## 0.9.38-beta
 - It can play together with 0.9.37-beta.
 - **Quit game saves the floor first.** Gear you had taken in the last minute was lost, and its box stayed empty. The next time you start, the run waits in the waiting room with CONTINUE on the elevator. A boss rush still puts you back at the start of its floor.

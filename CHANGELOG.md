@@ -1,5 +1,48 @@
 # Changelog
 
+## 0.9.40-beta
+- **Everyone in a party needs this version.** Update Let Us Die and Mod Drive 9000 together with it.
+- **A run's last death costs the bag, always.** Some ways of ending a run left mushrooms, beasts and items in the bag. The Lost Bag upgrade still saves its slots.
+- A teammate who ran out of lives and is still watching gets no rewards, prayers or buttons, and follows the party without having to press anything.
+- **Banish no longer loses the reward** when there is nothing to swap it for.
+- **Every ranked run goes to the leaderboard.** A run was not sent when an older record on your PC was higher.
+- **A floor you come back to keeps everything you left on it:** lockboxes, vending machines, mushrooms, animals and items. Now and then some of them were gone.
+- **Horde waves you had not cleared come again** when you continue on that floor.
+- **Events end when their last enemy is down.** Now and then one stayed open, or took another enemy with it.
+- **Blood Moon: fighters hit harder too.** Only their health went up.
+- **A material you put down keeps its tier.** It changed to the world's tier when you dropped it and picked it up again, higher or lower.
+- An item reward taken right after a weapon pickup, with a full bag, no longer lands on the floor without a word.
+- A paid fighter reroll is finished at the next start if the game closed in the middle of it.
+- A full stamp set pays kill coins when there is no room for its SPIRIT.
+- **A teammate can no longer kill the VIP with a finisher.** It goes down and can be carried, as for the host.
+- **Fixed a game crash with the coin locker.** Mushrooms, beasts and healing items sent there on CONTINUE sometimes did not show, and the next thing put in could close the game.
+- Fixed two more ways the game could close: a fighter bought in the freezer whose answer got lost, and the coin locker expanded right at its limit.
+- **A floor you had finished is paid** when the game closes in the loading screen of the way on. Its SPIRIT and XP were lost.
+- **Side elevators take you home on every floor.** On some days their list was empty.
+- **START works with every start grade you can pay for.** Coins from rewards were not counted while the elevator was open.
+- **Hernia's "Today's Lineup" fills up** as soon as you have researched a part. It could stay empty until midnight.
+- **Bosses out on a floor stay there.** Some fell through the floor and were gone, others stood out of reach.
+- Horde enemies brought closer to you attack at once. They could stand still until you moved on.
+- **Your runs stay ranked when a save could not be written** (a full disk, for example) and you then start the normal game.
+- **"Defeat enemies with a weapon" counts one-handed weapons too.** Only two-handed ones counted.
+- **The upgrade list at the Fort terminal no longer closes itself** for players who never chose a team.
+- **Blessings and curses that change your attack work the whole time** they are on you.
+- A floor's healing or repair you had not received yet is kept with the run.
+- In a party everyone gets their share of the VIP's ransom.
+- Everyone in a party sees the same statues, also on a floor you visit again.
+- **A teammate's wings, yo-yos and flames go away when they put them away.** They could hang in the air for minutes.
+- A teammate's Gorgon's Scepter shows the element they chose.
+- A Heaven Detour boss you left alive no longer counts as beaten.
+- **A weapon in your second or third weapon slot is no longer lost when you quit shortly after taking it.**
+- Lockboxes in dead ends and trap rooms stay where they were when you come back to a floor.
+- The skeletons Goto-9 keeps inside no longer count as enemies of the floor before they come out, and nothing aims at them.
+- A ghost you already met does not wait for you again after you continue.
+- The coin locker says why it does not take gear.
+- An effect of a super weapon that ran out no longer takes the others with it.
+- A run you set aside is safe, also when the game closes at that very moment.
+- Fixed a crash at a change of floors.
+- A super weapon's effects no longer carry over to the next floor.
+
 ## 0.9.39-beta
 - **Everyone in a party needs this version.** Update Let Us Die and Mod Drive 9000 together with it.
 - **A party's run keeps the strength it started with.** Start with four players and the enemies stay made for four until the run ends, also when somebody leaves. Nobody new can join a run that has started.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.41-beta
+- **Everyone in a party needs this version.** Update Let Us Die and Mod Drive 9000 together with it.
+- **The collab pack is a choice now.** POSTMORTEM works without the console version's collab gear, collab decals and the Hellhound Pair, and offers none of them then. Tick it on Mod Drive 9000's Mods page to have them. If you have it already, it stays on.
+- With Let It Revive on your PC its collab gear and the Hellhound Pair are used, without a second download.
+- **Lockdowns and hold-outs go on while the host is down.** The others can finish them, and everyone is paid.
+- **Every player sees the walls and the stop signs of a lockdown,** also after the lead went to someone else.
+- Let It Revive's login bonus and its event haters stay out of POSTMORTEM.
+
 ## 0.9.40-beta
 - **Everyone in a party needs this version.** Update Let Us Die and Mod Drive 9000 together with it.
 - **A run's last death costs the bag, always.** Some ways of ending a run left mushrooms, beasts and items in the bag. The Lost Bag upgrade still saves its slots.

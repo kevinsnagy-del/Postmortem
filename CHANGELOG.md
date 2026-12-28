@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.42-beta
+- **One Steam account has one place on the leaderboard.** Playing on two PCs gave one player two places. The best result of all your PCs counts now. On a second PC, or after installing Windows again, sign in through Steam once (Mod Drive tab, POSTMORTEM): it opens Steam's own page, and the mod never sees your password.
+- **One ranked run a day.** It was five. A run still counts only once it reaches depth 3, so an early death costs nothing. Unranked runs have no limit.
+- **Crowns beside your name.** The season's best 25 on the leaderboard wear one: top 3, top 10 and top 25. It shows over your head in a party, on the rank cards and on the leaderboard, and gives no advantage. If you have several, choose one where you edit your rank card.
+- **Supporters on Buy Me a Coffee get a crown as a thank-you.** Write your supporter code (Mod Drive tab, POSTMORTEM) in the note of a donation or membership.
+- The leaderboard showed your own picture on the card of the player you had selected.
+- RANDOMIZER: the reward stays owed when its SPIRIT cannot be paid right away. It was lost.
+- When gear of another mod is taken off this PC, the copy of your POSTMORTEM save made first is in the normal list of backups in Mod Drive 9000.
+
 ## 0.9.41-beta
 - **Everyone in a party needs this version.** Update Let Us Die and Mod Drive 9000 together with it.
 - **The collab pack is a choice now.** POSTMORTEM works without the console version's collab gear, collab decals and the Hellhound Pair, and offers none of them then. Tick it on Mod Drive 9000's Mods page to have them. If you have it already, it stays on.

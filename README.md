@@ -29,7 +29,7 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 - **POSTMORTEM's own drop table**, which follows the depth: gear up to **rarity 7**, gated by your grade.
 - **Lockboxes in random spots**, **lucky drops** from kills, and **reward rooms**.
 - **Skill decals** that stack, with a skill bar.
-- **Super weapons:** Death Toll, Hellhound Pair, Shadowpiercer, Thousand Fists, Bizarre Jojos, Yggdrasil and Shinigami, each with its own look and its own mechanic.
+- **Super weapons:** Death Toll, Hellhound Pair (with the collab pack or Let It Revive), Shadowpiercer, Thousand Fists, Bizarre Jojos, Yggdrasil and Shinigami, each with its own look and its own mechanic.
 
 ### Enemies and events
 - **No damage sponges:** deeper means enemies that hit harder and come in greater numbers, with only a little more health. The first floors are gentler.
@@ -57,7 +57,7 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 - **Online leaderboards:** Overall, Roguelike, Horde, Boss Rush, Achievements and Run Points, all-time and per three-month season, with the past seasons kept. Record runs are checked by the leaderboard server, and a save that used debug tools does not post. POSTMORTEM asks you once if you want to take part: your Steam name and your results are then shown to other players.
 
 ### Also
-- **Restored cut content:** four cut decals and 32 mushrooms for the mushroom effects the game handles but never used. Plus the console collab decals and gear.
+- **Restored cut content:** four cut decals and 32 mushrooms for the mushroom effects the game handles but never used. Plus, if you tick the collab pack, the console collab decals and gear.
 - **Co-op:** POSTMORTEM runs can be played together with [Let Us Die](https://github.com/kevinsnagy-del/LetUsDie); the party leader has the save and continues the run, the others keep their place in it. If the leader is gone and the party plays on, the save goes to the new leader. You can keep one saved run for each team size (two, three or four players) beside your solo run. A run belongs to the players who started it: nobody new joins until it is over, and its enemies stay as strong as for the team you started with.
 - Its own title movie and title music.
 
@@ -74,11 +74,11 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 
 ## Credits
 
-- The console collab decals and gear are **not part of this download**: Mod Drive 9000 downloads them from their original authors when POSTMORTEM is installed (checked file by file against the original; the decal stickers are rebuilt on your PC):
+- The console collab decals and gear are **not part of this download**: Mod Drive 9000 downloads them from their original authors when you tick the collab pack on its Mods page (checked file by file against the original; the decal stickers are rebuilt on your PC):
   - s3er0i9ng's [LetItDieOfflineSafeContentInstaller](https://github.com/s3er0i9ng/LetItDieOfflineSafeContentInstaller);
   - Let It Revive ([Nexus](https://www.nexusmods.com/letitdie/mods/15), [source](https://gitgud.io/ClaudiaDiva/LID-QuestRevival)), with thanks to ZeroUnderOne.
 
-  with thanks to spiritovod. See `ModDriveInstaller/lib/Installer/packs/postmortem-collab/CREDITS.md`. An internet connection is needed the first time POSTMORTEM is installed.
+  with thanks to spiritovod. See `ModDriveInstaller/lib/Installer/packs/postmortem-collab/CREDITS.md`. An internet connection is needed the first time the pack is installed. Without the pack POSTMORTEM works the same and does not offer them; a teammate then sees collab gear as plain gear.
 - The title music is used with permission.
 
 LET IT DIE belongs to GungHo Online Entertainment / Supertrick Games. This is an unofficial fan project.

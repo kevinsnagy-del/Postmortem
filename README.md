@@ -54,7 +54,7 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 - **Achievements** in Naomi's terminal (the rolodex), with dailies, weeklies and monthlies that pay legacy points.
 - **A profile card** with a title and a picture you unlock.
 - **The floor map** shows the floors you have visited, by name.
-- **Online leaderboards:** Overall, Roguelike, Horde, Boss Rush, Achievements and Run Points, all-time and per three-month season, with the past seasons kept. Record runs are checked by the leaderboard server, and a save that used debug tools does not post. POSTMORTEM asks you once if you want to take part: your Steam name and your results are then shown to other players.
+- **Online leaderboards:** Overall, Roguelike, Horde, Boss Rush, Achievements and Run Points, all-time and per three-month season, with the past seasons kept. Record runs are checked by the leaderboard server, and a save that used debug tools does not post. POSTMORTEM asks you once if you want to take part: your Steam name and your results are then shown to other players. One Steam account has one place, however many PCs you play on; for that a scrambled code made from your account is sent along, never your Steam ID.
 
 ### Also
 - **Restored cut content:** four cut decals and 32 mushrooms for the mushroom effects the game handles but never used. Plus, if you tick the collab pack, the console collab decals and gear.
@@ -76,9 +76,9 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 
 - The console collab decals and gear are **not part of this download**: Mod Drive 9000 downloads them from their original authors when you tick the collab pack on its Mods page (checked file by file against the original; the decal stickers are rebuilt on your PC):
   - s3er0i9ng's [LetItDieOfflineSafeContentInstaller](https://github.com/s3er0i9ng/LetItDieOfflineSafeContentInstaller);
-  - Let It Revive ([Nexus](https://www.nexusmods.com/letitdie/mods/15), [source](https://gitgud.io/ClaudiaDiva/LID-QuestRevival)), with thanks to ZeroUnderOne.
+  - LET IT REVIVE by Claudia-diva ([source](https://gitgud.io/ClaudiaDiva/LID-QuestRevival), [Nexus](https://www.nexusmods.com/letitdie/mods/15)), with thanks to ZeroUnderOne and spiritovod.
 
-  with thanks to spiritovod. See `ModDriveInstaller/lib/Installer/packs/postmortem-collab/CREDITS.md`. An internet connection is needed the first time the pack is installed. Without the pack POSTMORTEM works the same and does not offer them; a teammate then sees collab gear as plain gear.
+  The models and textures themselves belong to GungHo and its collab partners. See `ModDriveInstaller/lib/Installer/packs/postmortem-collab/CREDITS.md`. An internet connection is needed the first time the pack is installed. Without the pack POSTMORTEM works the same and does not offer them; a teammate then sees collab gear as plain gear.
 - The title music is used with permission.
 
 LET IT DIE belongs to GungHo Online Entertainment / Supertrick Games. This is an unofficial fan project.

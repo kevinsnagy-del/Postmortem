@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.9.43-beta
+- **Valhalla:** your fighter stands still while it charges, as intended. Holding the stick could walk you out of the charge.
+
 ## 0.9.42-beta
 - **One Steam account has one place on the leaderboard.** Playing on two PCs gave one player two places. The best result of all your PCs counts now. On a second PC, or after installing Windows again, sign in through Steam once (Mod Drive tab, POSTMORTEM): it opens Steam's own page, and the mod never sees your password.
 - **One ranked run a day.** It was five. A run still counts only once it reaches depth 3, so an early death costs nothing. Unranked runs have no limit.

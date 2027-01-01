@@ -13,7 +13,7 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 - **Easy, Medium and Hard**, and you can **start at any rank you have already reached**.
 
 ### Runs
-- **Random fighters** from your freezer. Death is permanent: a fallen fighter stays behind as a hater.
+- **Random fighters** from your freezer. Death is permanent: a fallen fighter stays behind as a hater, as strong as the floor it stands on.
 - **Lives** instead of kill-coin continues. Quitting the game does not refill them.
 - **Continue later:** ride a floor elevator back to the waiting room, or use Tryptamine D or a Solo Shelter, and the run is saved, even if you close the game. The hub elevators offer **CONTINUE** with the run's stats (run points, waves, lives, world level), and the **Abandon run** row there (or **X**) ends the run. Continuing sends the bag's mushrooms, beasts and healing items to the storage locker (healing items that do not fit go to the reward box).
 - **Quit mid-floor** and the run waits for you: **CONTINUE** on the waiting room's elevator goes on with it. (A boss rush starts again on the floor you left.)
@@ -54,11 +54,12 @@ This is a **beta**: lots of systems, some rough edges. Back up whenever you like
 - **Achievements** in Naomi's terminal (the rolodex), with dailies, weeklies and monthlies that pay legacy points.
 - **A profile card** with a title and a picture you unlock.
 - **The floor map** shows the floors you have visited, by name.
-- **Online leaderboards:** Overall, Roguelike, Horde, Boss Rush, Achievements and Run Points, all-time and per three-month season, with the past seasons kept. Record runs are checked by the leaderboard server, and a save that used debug tools does not post. POSTMORTEM asks you once if you want to take part: your Steam name and your results are then shown to other players. One Steam account has one place, however many PCs you play on; for that a scrambled code made from your account is sent along, never your Steam ID.
+- **Online leaderboards:** Overall, Roguelike, Horde, Boss Rush, Achievements and Run Points, all-time and per three-month season, with the past seasons kept. Runs are checked by the leaderboard server. An impossible result does not count; an odd one is marked "(being checked)" and is taken out at the end of the season if nobody has approved it. Ranked runs need unchanged game files, and a save that used debug tools does not post. POSTMORTEM asks you once if you want to take part: your Steam name and your results are then shown to other players. One Steam account has one place, however many PCs you play on; for that a scrambled code made from your account is sent along, never your Steam ID.
 
 ### Also
 - **Restored cut content:** four cut decals and 32 mushrooms for the mushroom effects the game handles but never used. Plus, if you tick the collab pack, the console collab decals and gear.
 - **Co-op:** POSTMORTEM runs can be played together with [Let Us Die](https://github.com/kevinsnagy-del/LetUsDie); the party leader has the save and continues the run, the others keep their place in it. If the leader is gone and the party plays on, the save goes to the new leader. You can keep one saved run for each team size (two, three or four players) beside your solo run. A run belongs to the players who started it: nobody new joins until it is over, and its enemies stay as strong as for the team you started with.
+- **Your own mods:** "Use my mods in POSTMORTEM (unranked)" in the Mod Drive 9000 app gives you a second POSTMORTEM save with them. The ranked save stays as it is.
 - Its own title movie and title music.
 
 ## Install

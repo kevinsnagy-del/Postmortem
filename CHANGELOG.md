@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.9.44-beta
+- Needs Mod Drive 9000 1.9.0.
+
+**Leaderboard**
+- **Fairer checks.** Your game now tells the server how the strongest hit of each floor came about: weapon, level, move and decals. A hit that is not possible does not count. Until now an honest backstab could be taken for cheating.
+- **A run that looks odd is marked "(being checked)".** It counts while its season runs. If nobody has approved it by the end of the season, it is taken out.
+- Ranked runs need unchanged game files. Mod Drive 9000 can switch other mods off for you: **Make ready for ranked**.
+- Versions before this one can rank for four more days.
+
+**Your mods in POSTMORTEM**
+- **A second, unranked save** with the mods you installed: "Use my mods in POSTMORTEM (unranked)" in Mod Drive 9000. Your ranked save is untouched.
+
+**Gear**
+- The cards show the real numbers: **+99** for a piece at its highest level (it said +98), its true attack and defence, and the premium mark.
+- A maxed piece, its level and its premium level show on the fighter's status page too.
+
+**Fixed**
+- **A stored reward opens** as soon as no enemy near you is fighting you. One enemy far away could block it for a whole floor.
+- **Ghosts of fallen fighters keep to the strength of the floor.** They could be far stronger than everything around them.
+- No enemy carries the secret Mini Magnum any more.
+- The skateboard uses the game's own button prompt.
+- Questions no longer run out over the edges of their box.
+- The card for quitting the game says where your run goes on.
+- A blueprint you pick up is saved at once.
+
 ## 0.9.43-beta
 - **Valhalla:** your fighter stands still while it charges, as intended. Holding the stick could walk you out of the charge.
 
